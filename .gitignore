@@ -1,0 +1,9 @@
+.venv/
+venv/
+env/
+face/
+__pycache__/
+*.pyc
+embeddings/
+.DS_Store
+.vscode/
